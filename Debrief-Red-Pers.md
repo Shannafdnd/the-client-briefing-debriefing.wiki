@@ -1,0 +1,1 @@
+[Hier](https://icthva-my.sharepoint.com/:w:/g/personal/sammy_bensink_hva_nl/EUvniY2JiH5Mn88gMDSflmwBlQ-5mSsjBvoZIvIberDnIA?e=Uhh6L9&wdOrigin=TEAMS-MAGLEV.p2p_ns.rwc&wdExp=TEAMS-TREATMENT&wdhostclicktime=1709546695597&web=1) een link naar de debrief. 
